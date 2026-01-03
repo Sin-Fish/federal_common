@@ -1,4 +1,12 @@
 """
+联邦学习系统通用模块包
+"""
+from . import model
+
+__all__ = [
+    'model'
+]
+"""
 federal_common package
 包含联邦学习系统中服务端和客户端共享的协议定义
 """
